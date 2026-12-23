@@ -1,0 +1,6 @@
+{
+  "name": "Gesture Tree｜掌心聖誕",
+  "description": "結合 GDG 四色風格與聖誕節氣氛的 3D 粒子互動聖誕樹，支援滑鼠與觸控旋轉瀏覽，為後續手勢與裝飾互動預留擴充空間。",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
